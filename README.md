@@ -1,3 +1,7 @@
+Nome:Lucas miranda leite rm:555161
+Guilherme Damásio Roselli rm:555873
+Gusthavo daniel de souza rm:554681
+
 # 🧠 Checkpoint 01 -- Data Science e Machine Learning
 
 Este projeto implementa os **35 exercícios solicitados** no Checkpoint
